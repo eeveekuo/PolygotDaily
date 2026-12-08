@@ -1,0 +1,7 @@
+{
+  "name": "Polyglot Daily: Translation Review Practice",
+  "description": "Daily multilingual translation and review practice for Taiwan Mandarin, Spanish, Korean, Japanese, and Taiwanese Hokkien with native-speaker AI feedback and customizable language orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
